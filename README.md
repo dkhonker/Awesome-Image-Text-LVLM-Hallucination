@@ -6,21 +6,21 @@ Paper titles will link to the papers. Dates use `YYYY-MM`. The Code column is fo
 
 ## Hallucination Induction and Analysis
 
-| Title | Models | Datasets | Venue | Date | Code |
-| --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — |
+| Title | Models | Datasets | Training-Free | Venue | Date | Code |
+| --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — |
 
 ## Hallucination Mitigation and Defense
 
-| Title | Models | Datasets | Venue | Date | Code |
-| --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — |
+| Title | Models | Datasets | Training-Free | Venue | Date | Code |
+| --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — |
 
 ## Hallucination Detection
 
-| Title | Models | Datasets | Venue | Date | Code |
-| --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | — |
+| Title | Models | Datasets | Training-Free | Venue | Date | Code |
+| --- | --- | --- | --- | --- | --- | --- |
+| — | — | — | — | — | — | — |
 
 ## Benchmarks
 
