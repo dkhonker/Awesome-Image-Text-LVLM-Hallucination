@@ -4,7 +4,7 @@ A paper and code index for hallucination in image–text large vision–language
 
 Paper titles will link to the papers. Dates use `YYYY-MM`. The Code column is for official implementations where available.
 
-## Attacks and Hallucination Induction
+## Hallucination Induction and Analysis
 
 | Title | Models | Datasets | Venue | Date | Code |
 | --- | --- | --- | --- | --- | --- |
